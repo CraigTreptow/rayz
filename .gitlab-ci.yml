@@ -12,7 +12,7 @@ pipeline-check:
 # ── Ruby ──────────────────────────────────────────────────────────────────────
 
 .ruby-base:
-  image: ruby:4.0.2
+  image: ruby:4.0.9
   variables:
     BUNDLE_PATH: vendor/bundle
   cache:
