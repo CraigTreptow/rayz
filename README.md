@@ -186,7 +186,7 @@ brew install mise
 **Install JRuby, Java, and dependencies:**
 ```bash
 cd jruby
-mise install   # installs JRuby 10.1 + OpenJDK 25 from jruby/mise.toml
+mise install   # installs JRuby 10.1.3 + OpenJDK 27 from jruby/mise.toml
 bundle install
 ```
 
@@ -269,7 +269,7 @@ mise use --global rust@latest
 
 # 2. Rebuild Ruby with YJIT enabled
 export PATH="$HOME/.cargo/bin:$PATH"
-RUBY_CONFIGURE_OPTS="--enable-yjit" mise install ruby@4.0.2
+RUBY_CONFIGURE_OPTS="--enable-yjit" mise install ruby@4.0.9
 
 # 3. Verify YJIT is available
 ruby --yjit --version  # Should show "+YJIT" in output

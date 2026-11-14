@@ -12,7 +12,7 @@ pipeline-check:
 # ── Ruby ──────────────────────────────────────────────────────────────────────
 
 .ruby-base:
-  image: ruby:4.0.2
+  image: ruby:4.0.9
   variables:
     BUNDLE_PATH: vendor/bundle
   cache:
@@ -50,10 +50,10 @@ test-ruby:
 # ── Python ────────────────────────────────────────────────────────────────────
 
 .python-base:
-  image: python:3.13-slim
+  image: python:3.15-slim
   variables:
     UV_CACHE_DIR: .uv-cache
-    UV_PYTHON: "3.14"
+    UV_PYTHON: "3.15"
   cache:
     key: uv-$CI_COMMIT_REF_SLUG
     paths:
@@ -61,7 +61,7 @@ test-ruby:
   before_script:
     - pip install uv --quiet
     - cd python
-    - uv python install 3.14
+    - uv python install 3.15
     - uv sync --quiet
 
 lint-python:
@@ -92,7 +92,7 @@ test-python:
 # ── Crystal ───────────────────────────────────────────────────────────────────
 
 .crystal-base:
-  image: crystallang/crystal:1.20.2
+  image: crystallang/crystal:1.22.3
   variables:
     CRYSTAL_CACHE_DIR: $CI_PROJECT_DIR/crystal/.crystal-cache
   cache:
@@ -129,7 +129,7 @@ test-crystal:
 # ── Rust ──────────────────────────────────────────────────────────────────────
 
 .rust-base:
-  image: rust:1.96
+  image: rust:1.100
   variables:
     CARGO_HOME: $CI_PROJECT_DIR/rust/.cargo-home
   cache:

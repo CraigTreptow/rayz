@@ -63,7 +63,7 @@ bundle exec standardrb --fix # Auto-fix formatting issues
 ### JRuby Setup
 ```bash
 cd jruby
-mise install      # Install JRuby 10.1 + OpenJDK 25 from jruby/mise.toml
+mise install      # Install JRuby 10.1.3 + OpenJDK 27 from jruby/mise.toml
 bundle install    # Install gem dependencies
 ```
 
@@ -86,7 +86,7 @@ bundle exec cucumber   # Run all 370 scenarios
 ### Python Setup
 ```bash
 cd python
-mise install      # Install Python 3.14.4 + uv
+mise install      # Install Python 3.15.2 + uv
 uv sync           # Install dependencies
 ```
 
@@ -139,7 +139,7 @@ crystal tool format .     # Format all Crystal source files in place
 ### Rust Setup
 ```bash
 cd rust
-mise install      # Install Rust 1.96.0 from root mise.toml
+mise install      # Install Rust 1.100.0 from root mise.toml
 ```
 
 ### Rust Running
@@ -325,7 +325,7 @@ open performance_results.html                 # View graphs in browser
 
 ### Ruby Style
 - Uses StandardRB for consistent formatting
-- Ruby 4.0.2 with Prism parser
+- Ruby 4.0.9 with Prism parser
 - Object-oriented design with clear inheritance hierarchies
 - **Named parameters**: All class constructors use named parameters for clarity (e.g., `Point.new(x: 0, y: 1, z: 2)`, `Camera.new(hsize: 400, vsize: 200, field_of_view: Math::PI / 3)`)
 
@@ -444,7 +444,7 @@ Full port of the Ruby implementation to JRuby (JVM). All 370 scenarios pass. Key
 - Reference tests from the book in `/book_features/` at the repo root (language-agnostic)
 
 ### Python Implementation - ✅ Complete
-Full port of the Ruby implementation to Python 3.14. Chapters 1-17 all implemented. Key differences from Ruby:
+Full port of the Ruby implementation to Python 3.15. Chapters 1-17 all implemented. Key differences from Ruby:
 
 - **Testing**: Uses `behave` (BDD with Gherkin) matching the book's feature files; 25 feature files in `python/features/`
 - **Parallelism**: `render_parallel` in `camera.py` uses `concurrent.futures.ThreadPoolExecutor`
@@ -460,7 +460,7 @@ Full port of the Ruby implementation to Crystal. Chapters 1-17 all implemented p
 - **Location**: `crystal/` directory; runner at `crystal/examples/run`
 
 ### Rust Implementation - ✅ Complete
-Full port of the Ruby implementation to Rust 1.96.0. Chapters 1-17 all implemented plus demos (torus, OBJ parser, nested groups, advanced features). Key differences from Ruby:
+Full port of the Ruby implementation to Rust 1.100.0. Chapters 1-17 all implemented plus demos (torus, OBJ parser, nested groups, advanced features). Key differences from Ruby:
 
 - **Testing**: Uses Rust's built-in `cargo test`; 41 unit tests in `rust/src/`
 - **Parallelism**: `rayon` crate for data-parallel row rendering; `RAYON_NUM_THREADS=1` for sequential variant
