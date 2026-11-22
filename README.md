@@ -269,7 +269,7 @@ mise use --global rust@latest
 
 # 2. Rebuild Ruby with YJIT enabled
 export PATH="$HOME/.cargo/bin:$PATH"
-RUBY_CONFIGURE_OPTS="--enable-yjit" mise install ruby@4.0.9
+RUBY_CONFIGURE_OPTS="--enable-yjit" mise install ruby@4.0.10
 
 # 3. Verify YJIT is available
 ruby --yjit --version  # Should show "+YJIT" in output
