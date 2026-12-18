@@ -63,7 +63,7 @@ bundle exec standardrb --fix # Auto-fix formatting issues
 ### JRuby Setup
 ```bash
 cd jruby
-mise install      # Install JRuby 10.1 + OpenJDK 25 from jruby/mise.toml
+mise install      # Install JRuby 10.1 + OpenJDK 27 from jruby/mise.toml
 bundle install    # Install gem dependencies
 ```
 
@@ -86,7 +86,7 @@ bundle exec cucumber   # Run all 370 scenarios
 ### Python Setup
 ```bash
 cd python
-mise install      # Install Python 3.14.4 + uv
+mise install      # Install Python 3.15.3 + uv
 uv sync           # Install dependencies
 ```
 
@@ -139,7 +139,7 @@ crystal tool format .     # Format all Crystal source files in place
 ### Rust Setup
 ```bash
 cd rust
-mise install      # Install Rust 1.96.0 from root mise.toml
+mise install      # Install Rust 1.100.1 from root mise.toml
 ```
 
 ### Rust Running

@@ -186,7 +186,7 @@ brew install mise
 **Install JRuby, Java, and dependencies:**
 ```bash
 cd jruby
-mise install   # installs JRuby 10.1 + OpenJDK 25 from jruby/mise.toml
+mise install   # installs JRuby 10.1 + OpenJDK 27 from jruby/mise.toml
 bundle install
 ```
 
